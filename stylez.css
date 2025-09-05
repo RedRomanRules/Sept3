@@ -1,0 +1,22 @@
+.highlight {
+    background-color: yellow;
+    padding: 5px;
+}
+
+.important {
+    font-weight: bold;
+    color: red;
+}
+
+/* Styling an ID */
+#main-title {
+    font-size: 36px;
+    text-align: center;
+    color: blue;
+}
+
+#special-paragraph {
+    border: 2px solid green;
+    padding: 10px;
+    margin: 20px;
+}
